@@ -1,0 +1,158 @@
+/* Custom Variables */
+:root {
+    /* Colors */
+    --green: #c5f82a;
+    --white: #ffffff;
+    --grey-700: #333333;
+    --grey-800: #1f1f1f;
+    --grey-900: #141414;
+    /* Transition */
+    --main-transition: all 0.4s ease;
+    /* Border */
+    --main-radius: 6px;
+    /* Box Shadow */
+    --main-box-shadow: box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1), 0 12px 24px rgba(5, 0, 0, 0.3), 12px 20px 30px rgba(10, 10, 10, 0.4);
+    --alt-box-shadow: box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 12px 24px rgba(10, 0, 0, 0.4), 12px 20px 30px rgba(20, 20, 20, 0.5);
+
+}
+/* Custom Variables */
+
+/* Gloable Rules */
+html {
+    scroll-behavior: smooth;
+}
+* {
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+}
+body {
+    font-family: "Public Sans", sans-serif;
+    background-color: var(--grey-900);
+}
+/* Small Screens */
+@media (min-width: 768px) {
+    .container {
+        width : 750px
+    }
+}
+/* Medium Screens */
+@media (min-width: 992px) {
+    .container {
+        width: 970px;
+    }   
+}
+/* Large Screens */
+@media (min-width: 1200px) {
+    .container {
+        width: 1170px;
+    }   
+}
+/* Gloable Rules */
+
+/* Layout & Styling */
+.social {
+    opacity: 0;
+    animation: feadUp 3s ease forwards;
+    transform: translateY(-20px);
+    -webkit-transform: translateY(-20px);
+    -moz-transform: translateY(-20px);
+    -ms-transform: translateY(-20px);
+    -o-transform: translateY(-20px);
+    -webkit-animation: feadUp 3s ease forwards;
+}
+.social .container {
+    width: 280px;
+    margin: 80px auto;
+    display: block;
+    background-color: var(--grey-800);
+    padding: 30px 0;
+    text-align: center;
+    box-shadow: var(--main-box-shadow);
+    transition: var(--main-transition);
+    border-radius: var(--main-radius);
+    -webkit-border-radius: var(--main-radius);
+    -moz-border-radius: var(--main-radius);
+    -ms-border-radius: var(--main-radius);
+    -o-border-radius: var(--main-radius);
+    -webkit-transition: var(--main-transition);
+    -moz-transition: var(--main-transition);
+    -ms-transition: var(--main-transition);
+    -o-transition: var(--main-transition);
+}
+@media (max-width: 767px) {
+    .social .container {
+        width: 330px;
+        margin: 90px auto;
+    }
+}
+.social .container img {
+    border-radius: 50%;
+    width: 90px;
+}
+.social .container h3 {
+    color: var(--white);
+    margin-bottom: 5px;
+}
+.social .container span {
+    display: block;
+    font-size: 12px;
+}
+.social .container span:first-of-type {
+    color: var(--green);
+}
+.social .container span:last-of-type {
+    margin: 20px 0;
+    color: var(--white);
+}
+.social .links .link {
+    color: white;
+    display: block;
+    margin: 10px auto 0;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 10px 20px;
+    width: 220px;
+    cursor: pointer;
+    background-color: var(--grey-700);
+    border-radius: var(--main-radius);
+    transition: var(--main-transition);
+    -webkit-transition: var(--main-transition);
+    -moz-transition: var(--main-transition);
+    -ms-transition: var(--main-transition);
+    -o-transition: var(--main-transition);
+}
+@media (max-width: 767px) {
+    .social .links .link {
+        width: 260px;
+    }
+}
+/* Hover Statement & Animation */
+.social .container:hover {
+    box-shadow: var(--alt-box-shadow);
+    transform: translateY(-10px);
+    -webkit-transform: translateY(-10px);
+    -moz-transform: translateY(-10px);
+    -ms-transform: translateY(-10px);
+    -o-transform: translateY(-10px);
+}
+.social .container .links .link:hover {
+    background-color: var(--green);
+    color: var(--grey-900);
+    box-shadow: var(--main-box-shadow);
+    transform: translateX(10px);
+    -webkit-transform: translateX(10px);
+    -moz-transform: translateX(10px);
+    -ms-transform: translateX(10px);
+    -o-transform: translateX(10px);
+}
+@keyframes feadUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        -webkit-transform: translateY(0);
+        -moz-transform: translateY(0);
+        -ms-transform: translateY(0);
+        -o-transform: translateY(0);
+}
+}
